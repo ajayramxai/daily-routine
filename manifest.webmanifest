@@ -1,0 +1,14 @@
+{
+  "name": "Daily Routine",
+  "short_name": "Daily Routine",
+  "description": "A gamified daily routine and habit tracker. No account or server: all data stays in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0E0B",
+  "theme_color": "#0D0E0B",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
