@@ -1,8 +1,10 @@
-# Daily Routine — your day as a boss fight
+# Daily Routine (Grow X) — your day as a boss fight
 
 A gamified daily routine tracker for your phone. Every day spawns a monster. Finish your Top 3, deep work, workout and learning blocks to hit it. Earn XP, climb ranks, keep your streak alive, and get nudged by **Bolt**, a tiny robot coach.
 
 **[▶ Try it live](https://ajayramxai.github.io/daily-routine/)** — no sign-up, no install, works offline in your browser.
+
+> This is the **web version of Grow X**. The app has since grown into a native iPhone app with widgets, a Dynamic Island focus timer and Face ID: **[Grow X for iPhone →](https://github.com/ajayramxai/grow-x-app)**
 
 <p>
   <img src="screenshots/play.jpg" width="260" alt="Play tab: daily monster battle, XP and focus mode">
