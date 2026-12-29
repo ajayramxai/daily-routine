@@ -58,4 +58,7 @@ Built by [Ajay Ram](https://github.com/ajayramxai) · [Instagram](https://instag
 
 ## License
 
-MIT
+© 2026 Ajay Ram / AchieverCoach Media. Free for non-commercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+- **You can** use, share and change it for free, as long as you keep the `Required Notice` credit line from [LICENSE](LICENSE).
+- **You can't** sell it or use it commercially without my written permission: ajay@achievercoachmedia.com
